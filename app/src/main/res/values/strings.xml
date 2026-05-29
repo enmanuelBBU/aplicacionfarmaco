@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">FarmaTurno Temuco</string>
+    <string name="title_login">Iniciar Sesión</string>
+    <string name="label_email">Correo Electrónico</string>
+    <string name="label_password">Contraseña</string>
+    <string name="btn_login">Ingresar</string>
+    <string name="hint_email">ejemplo@correo.com</string>
+    <string name="hint_search">Buscar farmacia por nombre...</string>
+    <string name="no_internet_title">Sin Conexión</string>
+    <string name="no_internet_msg">Se requiere conexión a Internet para obtener las farmacias de turno.</string>
+    <string name="btn_retry">Reintentar</string>
+    <string name="btn_exit">Salir</string>
+    <string name="btn_call">Llamar</string>
+    <string name="btn_directions">Dirigirse</string>
+    <string name="loading">Cargando...</string>
+    <string name="error_empty_fields">Los campos no pueden estar vacíos y contraseña de al menos 6 caracteres.</string>
+    <string name="error_login_failed">Error al iniciar sesión. Verifique sus credenciales.</string>
+</resources>

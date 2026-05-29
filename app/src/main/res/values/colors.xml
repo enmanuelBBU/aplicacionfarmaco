@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores Obligatorios del Sistema de Diseño -->
+    <color name="app_background">#E0E0E0</color> <!-- Gris Suave -->
+    <color name="primary">#1A531A</color> <!-- Verde Bosque Profundo -->
+    <color name="primary_dark">#113611</color>
+    <color name="secondary">#4682B4</color> <!-- Azul Acero -->
+    <color name="accent">#FFC107</color> <!-- Amarillo Ámbar -->
+
+    <!-- Colores Auxiliares Estéticos (Evitando fondos puramente blancos) -->
+    <color name="card_background">#F9F9F9</color> <!-- Gris Muy Claro para contraste de tarjetas -->
+    <color name="text_primary">#212121</color> <!-- Negro Carbón para legibilidad -->
+    <color name="text_secondary">#555555</color> <!-- Gris Oscuro para texto secundario -->
+    <color name="text_white">#FFFFFF</color> <!-- Texto blanco para botones oscuros -->
+    <color name="border_color">#CCCCCC</color>
+    
+    <!-- Colores por defecto del sistema -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
